@@ -23,10 +23,10 @@ US dollar volatility, the dollar's reserve currency status, and its role today.
 #2: **2026-04-24 [The contribution of FX to portfolio risk](https://github.com/dmueller-dev/quant-research/blob/main/papers/2026-04_The-contribution-of-FX-to-portfolio-risk/2026-04_The-contribution-of-FX-to-portfolio-risk.md)**  
 How foreign exchange exposures impact portfolio risk, both in terms of volatility and drawdowns.
 
-#3: **2026-11-XX Functional currency classification in multi-asset portfolios** (Working paper)  
+#3: **2026-12-XX Functional currency classification in multi-asset portfolios** (Working paper)  
 This paper establishes a functional taxonomy of global currencies based on their macro transmission mechanisms to portfolio risk and return. *Work in progress.*
 
-#4: **2027-02-XX Developing a robust strategic FX hedging policy by combining top-down and bottom-up analysis** (Working paper)  
+#4: **2027-03-XX Developing a robust strategic FX hedging policy by combining top-down and bottom-up analysis** (Working paper)  
 How to develop a robust FX hedging strategy for complex multi-asset portfolios using a disciplined investment process that combines top-down (portfolio-level) and bottom-up (currency-specific) decision-making. *Work in progress.*
 
 ## About the author
